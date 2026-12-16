@@ -3,6 +3,8 @@
 
 This project predicts whether a patient in an HIV clinical trial will die or experience a clinical failure during follow-up.
 
+Dataset can be found in this link: https://archive.ics.uci.edu/dataset/890/aids+clinical+trials+group+study+175
+
 The worst mistake in this case would be a false negative. A patient that need the treatment will not receive the necessary care.
 
 ## Data
